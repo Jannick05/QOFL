@@ -1,0 +1,6 @@
+{
+	"providers": [
+		{ "type": "bitmap", "file": "qofl:font/hearts.png", "height": 9, "ascent": 8, "chars": ["\uE000\uE001\uE002"] },
+		{ "type": "space", "advances": { "\uE003": -2 } }
+	]
+}

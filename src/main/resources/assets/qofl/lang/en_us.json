@@ -1,0 +1,13 @@
+{
+	"key.qofl.perspective": "Better Perspective (hold)",
+	"key.qofl.hud": "Move QOFL widgets",
+	"screen.qofl.hud": "Drag the widgets with the mouse. Esc saves.",
+	"screen.qofl.accounts": "Accounts",
+	"screen.qofl.accounts.button": "Account: %s",
+	"screen.qofl.accounts.add": "Add account",
+	"screen.qofl.accounts.remove": "Remove %s",
+	"screen.qofl.accounts.wait": "Logging in...",
+	"screen.qofl.accounts.code": "Enter the code %s in the browser (it is copied)",
+	"screen.qofl.accounts.done": "You are now %s",
+	"toast.qofl.update": "Installs when you close the game"
+}

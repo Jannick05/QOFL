@@ -1,0 +1,7 @@
+{
+	"schemaVersion": 1,
+	"id": "qofl-test",
+	"version": "1.0.0",
+	"environment": "client",
+	"entrypoints": { "fabric-client-gametest": ["qofl.PerspectiveTest", "qofl.HealthTest", "qofl.SpotifyTest", "qofl.HudTest", "qofl.AccountTest", "qofl.UpdaterTest"] }
+}

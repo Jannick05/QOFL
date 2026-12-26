@@ -1,0 +1,16 @@
+{
+	"schemaVersion": 1,
+	"id": "qofl",
+	"version": "${version}",
+	"name": "QOFL",
+	"description": "FPS counter, Better Perspective (free look), player health above name tags, a Spotify widget, movable potion effects and an account switcher.",
+	"environment": "client",
+	"entrypoints": { "client": ["qofl.Qofl"] },
+	"accessWidener": "qofl.accesswidener",
+	"mixins": ["qofl.mixins.json"],
+	"depends": {
+		"fabricloader": ">=0.17.0",
+		"minecraft": "1.21.11",
+		"fabric-api": "*"
+	}
+}

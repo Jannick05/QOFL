@@ -1,0 +1,13 @@
+{
+	"key.qofl.perspective": "Better Perspective (hold nede)",
+	"key.qofl.hud": "Flyt QOFL-widgets",
+	"screen.qofl.hud": "Træk i widgets med musen. Esc gemmer.",
+	"screen.qofl.accounts": "Konti",
+	"screen.qofl.accounts.button": "Konto: %s",
+	"screen.qofl.accounts.add": "Tilføj konto",
+	"screen.qofl.accounts.remove": "Fjern %s",
+	"screen.qofl.accounts.wait": "Logger ind...",
+	"screen.qofl.accounts.code": "Indtast koden %s i browseren (den er kopieret)",
+	"screen.qofl.accounts.done": "Du er nu %s",
+	"toast.qofl.update": "Installeres, når du lukker spillet"
+}
